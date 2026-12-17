@@ -1,4 +1,4 @@
-# NakamiLens
+# <img src="icon.svg" width="32" alt="NakamiLens icon"> NakamiLens
 
 **言語切替は、画面右上の「⚙ 設定」の一番上にあります。**
 **The language toggle is at the very top of Settings (⚙ button, top right).**
